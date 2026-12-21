@@ -22,5 +22,5 @@ I'm in my final year at Assiut National University (expected 2027). Over the las
 
 **Contact**
 
-- LinkedIn: [in/muhammed-ashraf]([https://www.linkedin.com/in/muhammed-ashraf](https://www.linkedin.com/in/muhammed-ashraf-24a0a5415?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+- LinkedIn: [in/muhammed-ashraf-24a0a5415](https://www.linkedin.com/in/muhammed-ashraf-24a0a5415)
 - Email: mohammed.ashraf.sui7@gmail.com
