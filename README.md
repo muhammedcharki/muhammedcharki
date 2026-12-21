@@ -8,10 +8,17 @@ I'm in my final year at Assiut National University (expected 2027). Over the las
 
 `Python` `C++` `Java` `C#` `Dart` · `Flask` `SQLAlchemy` `Jinja2` `Bootstrap` `Flutter` · `Pytest` `Selenium` · `SQLite` `Git` `Linux`
 
+**Projects**
+
+- **[Bank Management System](https://github.com/muhammedcharki/bank-management-system)**: full stack Flask app with accounts, deposits, withdrawals and transfers between accounts. 33 tests, 3 of them driving a real browser.
+- **[Library System](https://github.com/muhammedcharki/library-system)**: C++ library manager built on a hand written red-black tree and hash table. Search measured about 99% faster than a linear scan over 20,000 books.
+- **[auth-log-analyzer](https://github.com/muhammedcharki/auth-log-analyzer)**: reads an SSH auth log and flags brute force bursts and logins that came right after them. Python, no dependencies.
+- **[flask-secure-auth](https://github.com/muhammedcharki/flask-secure-auth)**: hashed passwords, login lockout, CSRF tokens and safe error messages, with 11 tests.
+
 **Right now**
 
-- Rebuilding two university projects into code I can show and explain, with tests behind it
-- Reading SSH auth logs to learn how network attacks actually look in practice
+- Adding tests before features, and reading the failures properly
+- Learning how network attacks look in real logs, not only in theory
 
 **Contact**
 
